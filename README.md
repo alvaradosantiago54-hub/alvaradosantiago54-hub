@@ -27,6 +27,12 @@ With one test account on iPhone and another on Android, I’d check three transi
 2. **Both are interested.** A single conversation opens. Both accounts should see the same messages after reopening the app.
 3. **One person blocks the other.** Neither can send a new message to the other.
 
+## Technical writing · HTTP language headers
+
+A visitor asks for a page in Spanish, but only the English version is available. Which language should the server report? My TypeScript example shows how to keep the requested language separate from the one actually served.
+
+[Read the guide](https://github.com/alvaradosantiago54-hub/alvaradosantiago54-hub/blob/main/Edge_Transformer_Sample.md) · [Run the example with 10 offline checks](https://github.com/alvaradosantiago54-hub/alvaradosantiago54-hub/blob/main/language.mts)
+
 ## Other work
 
 I’m experimenting with camera movement and touch controls in a third-person paintball prototype.
