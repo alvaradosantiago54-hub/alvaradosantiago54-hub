@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Santi
 
-<!--
-**alvaradosantiago54-hub/alvaradosantiago54-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m building a third-person paintball prototype. I’m exploring how to make aiming feel natural with both a mouse and a touchscreen.
 
-Here are some ideas to get you started:
+## Sample test plan · Mobile controls
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Imagine moving with your left thumb and firing with your right. What happens if a notification interrupts the game?
+
+| Player action | Expected behavior |
+| --- | --- |
+| Release the fire button while moving | Firing stops. Movement continues. |
+| Switch apps while holding both controls | The game clears both inputs. Returning to the game leaves the player still. |
+| Start moving again with one thumb | Only movement resumes. Firing needs a fresh tap. |
+
+I’d also check that the same controls stay readable in Spanish. For example, **Hold to fire** becomes **Mantén pulsado para disparar**, which needs more room on a small screen.
+
+## Working together
+
+I’m open to paid projects involving interface fixes, bug reproduction, and English-to-Spanish localization. I use AI tools to help with development and testing.
+
+**English / Español** · Puedes escribirme en cualquiera de los dos idiomas. Si el proyecto es público, mencióname en GitHub con los pasos para reproducir el error.
