@@ -1,21 +1,36 @@
 # Hi, I'm Santi
 
-I’m building a third-person paintball prototype. I’m exploring how to make aiming feel natural with both a mouse and a touchscreen.
+I’m a co-founder of [NIDO](https://nidoapp.org/). I work on product decisions and use AI tools to help develop and test the app.
 
-## Sample test plan · Mobile controls
+## NIDO · Finding a roommate in Colombia
 
-Imagine moving with your left thumb and firing with your right. What happens if a notification interrupts the game?
+Two people can agree on rent and still disagree about overnight guests. NIDO helps potential roommates talk about everyday habits before they decide to live together.
 
-| Player action | Expected behavior |
+**Preparing for launch on iOS and Android** · Bogotá, Chía and Cajicá, Colombia
+
+### What we’ve worked on
+
+| Area | Product decisions |
 | --- | --- |
-| Release the fire button while moving | Firing stops. Movement continues. |
-| Switch apps while holding both controls | The game clears both inputs. Returning to the game leaves the player still. |
-| Start moving again with one thumb | Only movement resumes. Firing needs a fresh tap. |
+| Profiles and discovery | People add a photo and a short introduction, set a rent budget and choose preferred areas. |
+| Compatibility | People can compare schedules, noise preferences, cleaning habits and expectations about visitors. |
+| Matching and chat | Both people have to express interest before they can start a conversation. |
+| Account access | The app supports email confirmation and optional Face ID on iPhone, with a password fallback. |
+| Privacy and safety | People can block a contact, report a profile or message, and request account deletion. |
+| Launch preparation | We prepared the [public site](https://nidoapp.org/), [support resources](https://nidoapp.org/soporte.html), store descriptions and a mobile test plan. |
 
-I’d also check that the same controls stay readable in Spanish. For example, **Hold to fire** becomes **Mantén pulsado para disparar**, which needs more room on a small screen.
+### Sample test case · Cross-platform chat
 
-## Working together
+With one test account on iPhone and another on Android, I’d check three transitions.
 
-I’m open to paid projects involving interface fixes, bug reproduction, and English-to-Spanish localization. I use AI tools to help with development and testing.
+1. **One person is interested.** Neither account can start a chat yet.
+2. **Both are interested.** A single conversation opens. Both accounts should see the same messages after reopening the app.
+3. **One person blocks the other.** Neither can send a new message to the other.
 
-**English / Español** · Puedes escribirme en cualquiera de los dos idiomas. Si el proyecto es público, mencióname en GitHub con los pasos para reproducir el error.
+## Other work
+
+I’m experimenting with camera movement and touch controls in a third-person paintball prototype.
+
+**Open to paid work** · UI fixes, mobile testing and English-to-Spanish localization.
+
+Puedes escribirme en español o en inglés. Si el proyecto es público, mencióname en GitHub con un ejemplo del problema.
